@@ -8,14 +8,19 @@ const { URLSearchParams } = require("url");
 
 const app = express();
 
-app.use((req, res, next) => {
-  console.log("first middleware");
+app.get("/", (req, res, next) => {
+  console.log("came froom first middleware");
   next();
 });
 
-app.use((req, res, next) => {
-  console.log("second middleware");
-  res.send("<P>Hello World</p>");
+app.post("/submit-details", (req, res, next) => {
+  console.log("submit details", req.url, req.method);
+  res.send("<p>Welcome to submit details page</p>");
+});
+
+app.use("/", (req, res, next) => {
+  console.log("came from another middleware", req.url);
+  res.send("<P> another middleware </p>");
 });
 
 const PORT = 3000;
