@@ -3,10 +3,31 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>404 page not found</title>
+    <link rel="stylesheet" href="/output.css" />
+    <title>404 - Wrong Address!</title>
   </head>
-  <body>
-    <header><h4>are bhai aisa koi page to exist hi nahi karta</h4></header>
-    <main><a href="/">home</a></main>
+  <body class="bg-gray-50 text-gray-800 min-h-screen flex flex-col">
+    <header class="bg-white shadow-sm py-4 px-6">
+      <h1 class="text-2xl font-bold text-rose-500">Airbnb</h1>
+    </header>
+
+    <main class="flex-grow flex items-center justify-center p-6">
+      <div class="bg-white p-8 rounded-lg shadow-md text-center max-w-md w-full border-t-4 border-rose-500">
+        <div class="text-5xl mb-3">🧳🗺️</div>
+        <h2 class="text-4xl font-extrabold text-rose-500 mb-2">404</h2>
+        <p class="text-lg font-semibold text-gray-800 mb-2">
+          Looks like your GPS took a vacation!
+        </p>
+        <p class="text-sm text-gray-500 mb-6">
+          This listing doesn't exist—unless you're trying to book a room in thin air.
+        </p>
+        <a
+          href="/"
+          class="inline-block bg-rose-500 hover:bg-rose-600 text-white font-medium py-2 px-6 rounded-md transition"
+        >
+          Take Me Back Home
+        </a>
+      </div>
+    </main>
   </body>
 </html>
