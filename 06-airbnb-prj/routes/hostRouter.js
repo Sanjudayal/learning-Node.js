@@ -13,9 +13,14 @@ hostRouter.get("/add-home", (req, res, next) => {
   res.sendFile(path.join(rootDir, "views", "addHome.html"));
 });
 
+const registeredHomes = [];
+
 hostRouter.post("/add-home", (req, res, next) => {
-  console.log(req.body);
+  console.log("registered home name", req.body, req.body.houseName);
+  registeredHomes.push({ houseName: req.body.houseName });
+  console.log(registeredHomes);
   res.sendFile(path.join(rootDir, "views", "addedHome.html"));
 });
 
-module.exports = hostRouter;
+exports.hostRouter = hostRouter;
+exports.registeredHomes = registeredHomes;
